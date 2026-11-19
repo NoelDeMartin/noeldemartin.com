@@ -6,6 +6,7 @@ use Carbon\Carbon;
 use Statamic\Entries\Entry as EntryModel;
 use Statamic\Entries\EntryCollection;
 use Statamic\Facades\Entry;
+use stdClass;
 
 /**
  * @property Carbon $publication_date
@@ -58,7 +59,7 @@ class Task extends StatamicModel
 
         return collect($this->comments())
             ->values()
-            ->map(function ($comment, $index) use ($startDate) {
+            ->map(function ($comment, $index) use ($startDate): stdClass {
                 $title = $comment->publication_date->display('datetime-short');
 
                 if ($comment->publication_date->eq($startDate)) {

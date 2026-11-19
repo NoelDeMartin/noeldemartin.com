@@ -73,7 +73,7 @@ if (! function_exists('parse_landmarks')) {
         preg_match_all('/<h(\d) id="([^"]+)"[^>]*>(.+?)<\/h\d>/sm', $html, $matches);
 
         return array_map(
-            fn ($_, $level, $anchor, string $title) => (object) [
+            fn ($_, $level, $anchor, string $title): stdClass => (object) [
                 'title' => trim(_remove_anchor_from_title($title)),
                 'anchor' => "#{$anchor}",
                 'level' => intval($level),
