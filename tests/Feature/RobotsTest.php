@@ -30,6 +30,7 @@ test('LLMs.txt', function () {
     $response->assertSee('## Projects', false);
     $response->assertSee('/blog/starting-something-new.md', false);
     $response->assertSee('/talks/interoperable-serendipity.md', false);
+    $response->assertSee('/work-with-me', false);
     $response->assertSee('https://umai.noeldemartin.com', false);
     $response->assertSee('https://soukai.js.org', false);
     $response->assertSee('/projects/geemba.md', false);
@@ -60,6 +61,7 @@ test('Sitemap', function () {
 
     $response->assertStatus(200);
     $response->assertSee('/blog');
+    $response->assertSee('/work-with-me');
     $response->assertSee('/projects/geemba');
     $response->assertSee('/slides/interoperable-serendipity');
     $response->assertSee('/tasks/reading-musashi-by-eiji-yoshikawa');
@@ -185,4 +187,14 @@ test('Task comments SEO', function () {
     $response->assertSee('<meta property="og:type" content="website">', false);
     $response->assertSee('"@type":"Action"', false);
     $response->assertSee('"actionStatus":"https:\/\/schema.org\/CompletedActionStatus"', false);
+});
+
+test('Work with me SEO', function () {
+    $response = $this->get('/work-with-me');
+
+    $response->assertStatus(200);
+    $response->assertSee('<title>Work with me | Noel De Martin</title>', false);
+    $response->assertSee('How to work with Noel De Martin.', false);
+    $response->assertSee('<meta property="og:type" content="website">', false);
+    $response->assertSee('"@type":"WebPage"', false);
 });

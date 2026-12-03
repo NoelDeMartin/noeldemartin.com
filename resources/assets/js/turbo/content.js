@@ -3,9 +3,18 @@ import { after } from '@noeldemartin/utils';
 let lastClickedUrl;
 let isClickNavigation = false;
 
-document.querySelectorAll('.heading-permalink').forEach((heading) => {
-    heading.dataset.turbo = false;
-});
+function disableTurboForAnchors() {
+    document
+        .querySelectorAll('.heading-permalink, a[href^="#"]')
+        .forEach((link) => {
+            link.dataset.turbo = false;
+        });
+}
+
+disableTurboForAnchors();
+
+document.addEventListener('turbo:load', disableTurboForAnchors);
+document.addEventListener('turbo:frame-load', disableTurboForAnchors);
 
 document.addEventListener('turbo:click', (event) => {
     lastClickedUrl = event.detail.url;

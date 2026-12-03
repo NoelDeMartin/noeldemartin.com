@@ -1,0 +1,80 @@
+title: 'Consulting Project'
+tabs:
+  main:
+    display: Main
+    sections:
+      - fields:
+          - handle: title
+            field:
+              type: text
+              required: true
+              validate:
+                - required
+          - handle: client
+            field:
+              type: text
+              display: Client
+              required: true
+              validate:
+                - required
+              width: 50
+          - handle: client_url
+            field:
+              type: link
+              display: 'Client URL'
+              required: true
+              validate:
+                - required
+              width: 50
+          - handle: link
+            field:
+              type: link
+              display: Link
+              width: 66
+          - handle: link_label
+            field:
+              type: text
+              display: 'Link label'
+              width: 33
+          - handle: logo
+            field:
+              type: text
+              display: Logo
+              width: 33
+          - handle: logo_classes
+            field:
+              type: text
+              display: 'Logo classes'
+              width: 66
+          - handle: partner
+            field:
+              type: text
+              display: Partner
+              width: 33
+          - handle: partner_url
+            field:
+              type: link
+              display: 'Partner URL'
+              width: 33
+          - handle: partner_logo
+            field:
+              type: text
+              display: 'Partner logo'
+              width: 33
+          - handle: screenshot
+            field:
+              type: text
+              display: Screenshot
+          - handle: content
+            field:
+              type: markdown
+              display: Description
+              antlers: true
+  sidebar:
+    display: Sidebar
+    sections:
+      - fields:
+          - handle: date
+            field:
+              type: text
+              display: Date

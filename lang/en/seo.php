@@ -157,4 +157,13 @@ return [
         'name' => "Noel De Martin's Podcast",
         'description' => "I don't really have a podcast, but I published an episode once generated with NotebookLM.",
     ],
+
+    'work-with-me' => [
+        'description' => 'How to work with Noel De Martin.',
+    ],
+
+    'schema:work-with-me' => [
+        'name' => 'Work with me',
+        'description' => 'How to work with Noel De Martin.',
+    ],
 ];

@@ -108,6 +108,17 @@ test('Brag', function () {
     assertSeeIn($response, 'main', 'Interoperable Serendipity');
 });
 
+test('Work with me', function () {
+    $response = $this->get('/work-with-me');
+
+    $response->assertStatus(200);
+    assertSeeIn($response, 'main', 'Work with me');
+    assertSeeIn($response, 'main', 'Solid Protocol');
+    assertSeeIn($response, 'main', 'Work');
+    assertSeeIn($response, 'main', 'FAQs');
+    assertSeeIn($response, 'main', 'Are you working alone?');
+});
+
 test('Content', function () {
     $this->get('/blog/10-years-as-a-software-developer')->assertStatus(200);
     $this->get('/blog/why-solid')->assertStatus(200);

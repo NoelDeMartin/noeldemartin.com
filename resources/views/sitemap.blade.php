@@ -33,6 +33,11 @@
     @endforeach
 
     <url>
+        <loc>{{ sroute('work-with-me') }}</loc>
+        <priority>0.8</priority>
+    </url>
+
+    <url>
         <loc>{{ route('cv') }}</loc>
         <priority>0.6</priority>
     </url>

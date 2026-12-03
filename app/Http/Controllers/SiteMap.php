@@ -13,7 +13,7 @@ class SiteMap extends Controller
     public function __invoke(): Response
     {
         /** @var string $content */
-        $content = Cache::remember('sitemap', 3600, fn () => view('sitemap.index', $this->getSiteContent())->render());
+        $content = Cache::remember('sitemap', 3600, fn () => view('sitemap', $this->getSiteContent())->render());
 
         return response($content)->header('Content-Type', 'application/xml');
     }

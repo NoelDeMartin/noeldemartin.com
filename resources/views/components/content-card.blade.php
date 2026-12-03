@@ -31,20 +31,6 @@
     <div class="max-w-readable [&>p]:my-3">
         {!! $slot !!}
 
-        @isset($links)
-            <span class="flex gap-1">
-                @foreach ($links as $linkText => $linkUrl)
-                    <a
-                        href="{{ $linkUrl }}"
-                        target="_blank"
-                        class="bg-blue hover:bg-blue-darker rounded-sm px-2 py-1 text-sm text-white no-underline visited:text-white hover:text-white"
-                    >
-                        {{ $linkText }}
-                    </a>
-                @endforeach
-            </span>
-        @endisset
-
         @isset($url)
             <a href="{{ $url }}" aria-hidden="true">Read more</a>
         @endisset

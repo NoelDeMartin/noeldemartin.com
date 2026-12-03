@@ -5,6 +5,7 @@ tree:
     children:
       - entry: beastmasters
       - entry: geemba
+  - entry: work-with-me
   - entry: talks
   - entry: now
   - entry: brag

@@ -2,7 +2,7 @@
 id: brag
 title: 'Brag Document'
 blueprint: page
-template: brag/index
+template: brag
 ---
 
 This page is a [brag document](https://mostlytechnical.com/episodes/132-ian-shipped-outro#t=1h4m48s), you'll find the things I'm most proud of in my career and what I consider I'm good at.
@@ -31,9 +31,7 @@ Still, I have a lot of side-projects. When I'm in full control, these are my too
 
 <summary class="hover:text-blue-darkest focus:text-blue-darkest m-0 flex cursor-pointer list-none items-center gap-2 text-base font-medium [&::-webkit-details-marker]:hidden">{{ partial src="icons/chevron-right" class="size-4 shrink-0 fill-current transition-transform group-open:rotate-90" /}}What about AI?</summary>
 
-In case you are wondering, <a href="https://noeldemartin.com/tasks/raising-an-agent">I'm also experimenting with AI</a>. And yes, it's clear to me that it's the future of development and I use it more every day.
-
-Still, I would be lying if I said that I don't write code by hand anymore. In the end, I do believe in using the best tool for the job, and sometimes that still means not relying completely on generative models.
+In case you are wondering, <a href="https://noeldemartin.com/tasks/raising-an-agent">I'm also experimenting with AI</a>. And yes, it's clear to me that it's the future of development and I use it more every day. I don't write almost any code by hand anymore, but I still review most of it. This may change in the next few months, though!
 
 </details>
 

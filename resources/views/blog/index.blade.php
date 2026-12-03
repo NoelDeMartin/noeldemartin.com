@@ -9,15 +9,17 @@
         @endantlers
     </div>
 
-    <a
-        class="bg-rss top-8 right-2 mt-2 flex items-center justify-center rounded-sm p-1 text-sm text-white no-underline opacity-75 hover:text-white hover:opacity-100 focus:opacity-100 md:absolute"
-        href="{{ route('blog.rss') }}"
+    <x-button
+        variant="rss"
+        size="sm"
+        class="top-8 right-2 mt-2 w-full md:absolute md:w-auto"
+        :href="route('blog.rss')"
         title="Open RSS feed"
         target="_blank"
     >
-        <span class="mr-1 text-white">Subscribe with RSS</span>
-        <s:partial src="icons/rss" class="inline h-3 fill-current text-white" />
-    </a>
+        <span>Subscribe with RSS</span>
+        <s:partial src="icons/rss" class="size-3.5 fill-current" />
+    </x-button>
 
     <h2 class="text-blue-darker mt-8 flex items-center justify-start space-x-1">
         <s:partial src="icons/seedling" class="size-5" />

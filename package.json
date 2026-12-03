@@ -4,7 +4,8 @@
     "scripts": {
         "build": "vite build",
         "dev": "vite",
-        "lint": "prettier . -c"
+        "lint": "prettier . --check",
+        "format": "prettier . --write"
     },
     "dependencies": {
         "@hotwired/turbo": "^8.0.12",

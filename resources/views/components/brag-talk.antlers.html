@@ -63,19 +63,15 @@
 
             {{ if video_url }}
                 <div class="mt-4">
-                    <a
-                        href="{{ video_url }}"
-                        target="_blank"
-                        class="bg-grey-lightest hover:bg-red-50 flex w-full items-center justify-center rounded px-4 py-2 text-sm text-gray-900 no-underline"
-                    >
+                    <x-button variant="youtube" :href="video_url" target="_blank" class="w-full">
                         {{ partial src="icons/youtube" class="size-5 fill-current text-[#FF0000]" /}}
-                        <span class="ml-1">
+                        <span>
                             Watch on Youtube
                             {{ if video_duration }}
                                 ({{ video_duration }})
                             {{ /if }}
                         </span>
-                    </a>
+                    </x-button>
                 </div>
             {{ /if }}
         </div>

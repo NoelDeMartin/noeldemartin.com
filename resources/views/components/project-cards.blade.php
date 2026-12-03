@@ -1,4 +1,7 @@
-<h2 class="{{ $titleClass ?? 'mt-8' }} text-blue-darker font-bold">
+<h2
+    {{ $attributes->only('id') }}
+    class="{{ $titleClass ?? 'mt-8' }} text-blue-darker font-bold"
+>
     {{ $title }}
 </h2>
 

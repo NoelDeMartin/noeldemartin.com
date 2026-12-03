@@ -1,0 +1,18 @@
+title: 'Consulting FAQ'
+tabs:
+  main:
+    display: Main
+    sections:
+      - fields:
+          - handle: title
+            field:
+              type: text
+              display: Question
+              required: true
+              validate:
+                - required
+          - handle: content
+            field:
+              type: markdown
+              display: Answer
+              antlers: true

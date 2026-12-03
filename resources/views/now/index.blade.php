@@ -22,25 +22,23 @@
         <div
             class="mt-2 flex flex-row gap-2 md:absolute md:top-0 md:right-0 md:flex-col"
         >
-            <a
-                class="bg-rss flex items-center justify-start rounded-sm p-1 text-sm text-white no-underline opacity-75 hover:text-white hover:opacity-100 focus:opacity-100"
-                href="{{ route('now.rss') }}"
+            <x-button
+                variant="rss"
+                size="sm"
+                :href="route('now.rss')"
                 aria-label="Open RSS feed"
                 title="Open RSS feed"
                 target="_blank"
             >
-                <span class="mr-1 text-white">Subscribe with RSS</span>
-                <s:partial
-                    src="icons/rss"
-                    class="inline h-3 fill-current text-white"
-                />
-            </a>
+                <span>Subscribe with RSS</span>
+                <s:partial src="icons/rss" class="size-3.5 fill-current" />
+            </x-button>
         </div>
     </div>
 
     <div class="max-w-readable">
         @antlers
-            {{ content }}
+            {{ content | wrap_emoji }}
         @endantlers
     </div>
 
