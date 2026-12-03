@@ -26,7 +26,8 @@
             "location": "Remote",
             "highlights": [
                 "Working on a [Governmental pod provider and logbook](https://govtechlab.public.lu/en/call-solution/2026/gov-pod-provider.html) for Luxembourg's Ministry of Culture (in partnership with [MarsBased](https://marsbased.com/)).",
-                "Built [Design System for SolidOS](https://solidos.solidcommunity.net/public/2026/NLnet%20Grant%20Milestone%203m%20and%203p.html)."
+                "Built [Design System for SolidOS](https://solidos.solidcommunity.net/public/2026/NLnet%20Grant%20Milestone%203m%20and%203p.html).",
+                "Find more about my consulting projects in [noeldemartin.com/work-with-me](/work-with-me)."
             ],
             "technologies": ["VueJS", "Web Components", "TypeScript"]
         },
