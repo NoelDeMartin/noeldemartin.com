@@ -12,12 +12,21 @@
             by Noel De Martin
         </div>
         <div class="grow"></div>
-        <a
-            href="{{ sroute('site') }}"
-            class="hover:text-blue-darkest mt-4 underline md:mt-0"
-            data-turbo-frame="mainframe"
-        >
-            about this site
-        </a>
+        <div class="mt-4 flex items-center gap-4 md:mt-0">
+            <a
+                href="{{ sroute('work-with-me') }}"
+                class="hover:text-blue-darkest underline"
+                data-turbo-frame="mainframe"
+            >
+                work with me
+            </a>
+            <a
+                href="{{ sroute('site') }}"
+                class="hover:text-blue-darkest underline"
+                data-turbo-frame="mainframe"
+            >
+                about this site
+            </a>
+        </div>
     </div>
 </footer>

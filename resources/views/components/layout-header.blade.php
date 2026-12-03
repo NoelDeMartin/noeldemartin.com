@@ -4,34 +4,52 @@
     data-collapsed="{{ json_encode($collapsed) }}"
 >
     <div class="bg-header absolute top-0 left-0 z-0 h-full w-[500vw]"></div>
-    <div class="max-w-content z-10 flex w-full overflow-hidden">
-        <a
-            class="hover:bg-overlay mr-2 flex h-full cursor-pointer items-center px-3 md:hidden print:hidden"
-            @click="navigationOpen = !navigationOpen"
-        >
-            <s:partial src="icons/menu" class="h-8 fill-current" />
-        </a>
+    <div class="max-w-content z-10 flex w-full justify-between overflow-hidden">
+        <div class="flex min-w-0">
+            <a
+                class="hover:bg-overlay mr-2 flex h-full cursor-pointer items-center px-3 md:hidden print:hidden"
+                @click="navigationOpen = !navigationOpen"
+            >
+                <s:partial src="icons/menu" class="h-8 fill-current" />
+            </a>
 
-        <a
-            href="{{ sroute("home") }}"
-            aria-hidden="true"
-            title="Home"
-            class="flex"
-            tabindex="-1"
-            data-turbo-frame="mainframe"
-        >
-            <img
-                src="/img/myface.png"
-                alt=""
-                class="mr-2 h-[160%] translate-y-[-15%] transform md:mr-4 lg:mr-8 print:h-full print:translate-y-0"
-            />
-            <div class="my-auto grow" style="height: 80%">
-                <s:partial
-                    src="icons/site-title"
-                    class="h-full fill-current text-black"
+            <a
+                href="{{ sroute("home") }}"
+                aria-hidden="true"
+                title="Home"
+                class="flex"
+                tabindex="-1"
+                data-turbo-frame="mainframe"
+            >
+                <img
+                    src="/img/myface.png"
+                    alt=""
+                    class="mr-2 h-[160%] translate-y-[-15%] transform md:mr-4 lg:mr-8 print:h-full print:translate-y-0"
                 />
-            </div>
-        </a>
+                <div class="my-auto grow" style="height: 80%">
+                    <s:partial
+                        src="icons/site-title"
+                        class="h-full fill-current text-black"
+                    />
+                </div>
+            </a>
+        </div>
+
+        <div
+            class="hidden shrink-0 items-end pr-2 pb-2.5 transition-[visibility] duration-500 md:flex md:in-data-[collapsed=true]:invisible print:hidden"
+        >
+            <a
+                href="{{ sroute("work-with-me") }}"
+                data-turbo-frame="mainframe"
+                class="group text-sm font-normal text-black/65 no-underline transition-colors visited:text-black/65 hover:text-black focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-black"
+            >
+                <span
+                    class="border-b border-transparent transition-colors group-hover:border-black/60"
+                >
+                    Want to work with me?
+                </span>
+            </a>
+        </div>
     </div>
     <nav
         aria-label="Site navigation"
@@ -86,6 +104,16 @@
                         </span>
                     </a>
                 @endforeach
+            </div>
+            <div class="relative z-10 md:hidden">
+                <a
+                    href="{{ sroute("work-with-me") }}"
+                    data-turbo-frame="mainframe"
+                    class="hover:bg-overlay relative flex items-center px-4 py-3 text-sm font-normal text-black/75 no-underline visited:text-black/75 hover:text-black"
+                    @click="navigationOpen = false"
+                >
+                    <span>Want to work with me?</span>
+                </a>
             </div>
         </div>
     </nav>
