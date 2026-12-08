@@ -4,7 +4,7 @@ title: 'Media Kraken'
 blueprint: project
 category: app
 logo: media-kraken
-link: 'https://noeldemartin.github.io/media-kraken/'
+link: 'https://media-kraken.noeldemartin.com'
 state: live
 platform: PWA
 ---
