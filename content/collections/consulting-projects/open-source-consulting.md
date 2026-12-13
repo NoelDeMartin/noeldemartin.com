@@ -5,6 +5,7 @@ title: Open Source
 client: Solid Community
 client_url: https://solidproject.org
 logo: solid
+date: Ongoing
 link: /projects
 link_label: 'See all projects'
 ---
